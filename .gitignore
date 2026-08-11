@@ -1,0 +1,7 @@
+warehouse/config.local.php
+Thumbs.db
+.DS_Store
+*.log
+*.zip
+.zip
+node_modules/

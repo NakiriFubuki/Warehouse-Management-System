@@ -1,0 +1,7 @@
+<?php
+$base = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '')), '/');
+$query = isset($_SERVER['QUERY_STRING']) && $_SERVER['QUERY_STRING'] !== ''
+    ? '?' . $_SERVER['QUERY_STRING']
+    : '';
+header('Location: ' . $base . '/public/login.php' . $query);
+exit;

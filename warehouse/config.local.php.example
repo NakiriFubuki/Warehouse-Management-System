@@ -1,0 +1,16 @@
+<?php
+/**
+ * cPanel production database config
+ * Copy to config.local.php and fill in cPanel MySQL credentials.
+ */
+return [
+    'db' => [
+        'host' => 'localhost',
+        'name' => 'your_cpanel_db_name',
+        'user' => 'your_cpanel_db_user',
+        'pass' => 'your_db_password',
+    ],
+    // Optional: set if auto-detection does not match your server path.
+    // Example for https://engchoonhao.kolejsynergy.com/warehouse/warehouse/public
+    // 'base_url' => '/warehouse/warehouse/public',
+];
